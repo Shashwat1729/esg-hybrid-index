@@ -20,8 +20,8 @@ build ESG scores from public data. Such pipelines combine regulatory filings,
 free governance scores and financial-statement ratios, each justified by an
 economic rationale such as ``higher operating margin within a sector implies
 lower emissions intensity'' \cite{konar2001does, edmans_2011, damato_2022}.
-They are transparent, but transparency does not establish validity. Two
-questions are rarely asked of them: what the resulting score measures once
+These pipelines are open to inspection, yet two questions are rarely asked
+of them: what the resulting score measures once
 each input is traced to its actual source, and whether the evidence usually
 offered for such indices can distinguish a good composite from a bad one.
 
@@ -40,14 +40,15 @@ works. We corrected the former and replaced the latter with an
 out-of-sample (OOS) test whose universe, weights and hypotheses were fixed
 before any post-snapshot price was downloaded.
 
-The study answers four research questions. RQ1 asks what a public-data ESG
-score for mid-caps measures, and how much of it is financial information
-already contained in the other factors. RQ2 asks how far common in-sample
-validation designs overstate the quality of such a composite. RQ3 asks
-whether, over the following \TradingDaysUS trading days, the composite
-predicts returns and its ESG component predicts risk. RQ4 asks whether any
-risk signal reflects ESG information, a known risk characteristic, or past
-volatility carried forward. Figure~\ref{fig:overview} maps the study design
+We organise the study around four research questions. The first (RQ1) is
+what a public-data ESG score for mid-caps measures, and how much of it is
+financial information already contained in the other factors. RQ2 measures
+how far common in-sample validation designs overstate the quality of such a
+composite. In RQ3 we test whether, over the following \TradingDaysUS trading
+days, the composite predicts returns and its ESG component predicts risk.
+Where it does predict risk, RQ4 examines whether the signal reflects ESG
+information, a known risk characteristic, or past volatility carried
+forward. Figure~\ref{fig:overview} maps the study design
 onto these questions.
 
 \begin{figure*}[t]
@@ -88,6 +89,6 @@ finding agrees with the view that ESG operates mainly through risk
 \cite{albuquerque_2019, lins_2017}, but in our data the part of the score
 responsible is financial information and slow-moving volatility. The results
 also bear out warnings about false discoveries and backtest overfitting in
-factor research \cite{harvey_2016, bailey_2017}: a transparent composite can
-still be invalid, and only out-of-sample evidence, traced back to its data
-sources, separates the two.
+factor research \cite{harvey_2016, bailey_2017}. In our case the in-sample
+evidence favoured the index, and it took an out-of-sample test, traced back
+to the data sources, to show that it does not predict returns.

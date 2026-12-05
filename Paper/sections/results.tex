@@ -110,7 +110,7 @@ $[\BoundExLow,\BoundExHigh]$~pp; the excess turns negative under both bounds
 because the top-ranked firm (CTRA) was among the exits and the bounds keep it
 in the portfolio.
 
-ESG does predict risk, so H2 is supported. Controlling for trailing
+H2, by contrast, is supported. Controlling for trailing
 volatility, higher ESG predicts lower realised volatility, with partial
 $\rho=\HTwoEst$ (95\% CI $[\HTwoLo,\HTwoHi]$, Holm $p=\HTwoHolm$). The effect
 is modest relative to the persistence of volatility itself: trailing
@@ -205,7 +205,7 @@ over (\DryAnchor,\,\DryEnd] given the preceding months. 95\% intervals.}
 \label{fig:mechanism}
 \end{figure*}
 
-The signal survives known risk characteristics. With all controls and
+Known risk characteristics do not absorb the signal. With all controls and
 sector and country effects, the ESG coefficient is \HFourEst (95\% CI
 $[\HFourLo,\HFourHi]$, one-sided $p=\HFourP$; H4). A double sort agrees:
 within trailing-volatility terciles, high-ESG firms had \DSAvg~pp lower
@@ -217,9 +217,8 @@ it has the same sign in both countries (US \HTwoUS, India \HTwoIndia). The
 ESG--beta association does not survive full controls (\BetaFullESG,
 $p=\BetaFullESGP$), and no ESG measure predicts drawdowns.
 
-The signal does not come from measured ESG data. It sits in the S pillar
-(\HFourS, $p=\HFourSP$), whose inputs are almost all financial proxies,
-while the G pillar carries none of it (\HFourG). Splitting each firm's cells
+Its source is the S pillar (\HFourS, $p=\HFourSP$), whose inputs are almost
+all financial proxies; the G pillar carries none of it (\HFourG). Splitting each firm's cells
 by source makes the point directly. Measured cells (ISS, SEC, registry) are
 nearly independent of the financial factors ($R^2=\RSqMeas$) and have
 partial $\rho=\PartMeas$ with realised volatility (CI
@@ -230,7 +229,8 @@ strong raw association (\PartImp) that vanishes once sector fixed effects
 are included. Adding measured-cell ESG to the out-of-fold volatility
 forecast changes $R^2$ by \CVDeltaMeas.
 
-The signal is small and partly stale volatility. Adding the composite to a
+The effect is also small, and part of it is stale volatility. Adding the
+composite to a
 cross-validated volatility forecast raises out-of-fold $R^2$ from \CVBaseRSq
 to \CVESGRSq, an improvement in \CVShareImproved\% of repeats but only
 \CVDeltaESG in size. Given pre-snapshot volatility, ESG's partial
@@ -305,7 +305,8 @@ uncertainty dominates sampling uncertainty (\CIWidthTopWeights against
 \CIWidthTopSampling ranks). Of the \TopN current constituents, \NPTopHalf
 remain in the top-\TopN in at least half of the draws, and a perturbed
 portfolio is expected to share \ExpOverlap names with the published one.
-Stable rankings do not, however, make the construction predictive.
+This stability concerns the ranking itself; Section~\ref{sec:res_oos} shows
+that the ranking does not predict returns.
 
 \begin{figure}[t]
 \centering
